@@ -1,0 +1,29 @@
+{
+  "boards": [
+    { "id": 1, "title": "Main Board" }
+  ],
+  "columns": [
+    { "id": 1, "boardId": 1, "title": "Todo", "order": 1 },
+    { "id": 2, "boardId": 1, "title": "In Progress", "order": 2 },
+    { "id": 3, "boardId": 1, "title": "Done", "order": 3 }
+  ],
+  "tasks": [
+    {
+      "id": 1,
+      "columnId": 1,
+      "boardId": 1,
+      "title": "Сделать UI карточки задачи",
+      "description": "Сверстать карточку задачи в стиле Kanban: заголовок, приоритет, исполнитель, даты. Поддержать drag-and-drop между колонками.",
+      "priority": "high",
+      "assignee": "Ramazan",
+      "reporter": "Ramazan",
+      "type": "task",
+      "status": "todo",
+      "labels": ["frontend", "ui"],
+      "createdAt": "2026-02-13",
+      "updatedAt": "2026-02-13",
+      "dueDate": "2026-02-20",
+      "estimate": "3h"
+    }
+  ]
+}
